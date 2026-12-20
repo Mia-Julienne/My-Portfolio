@@ -11,6 +11,7 @@ coverage/
 # Environment variables and credentials
 .env
 .env.*
+!.env.example
 !.env.template
 
 # Local Supabase state

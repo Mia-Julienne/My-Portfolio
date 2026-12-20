@@ -241,7 +241,7 @@ describe("POST /api/contact", () => {
   });
 
   it("normalizes Gmail app passwords and ignores a mismatched from display address", async () => {
-    process.env.SMTP_PASS = "uhpc vzbc qokp qtzs";
+    process.env.SMTP_PASS = "unit test app password";
     process.env.SMTP_FROM =
       "Mia's Services <wrong-address@example.test>";
 
@@ -250,7 +250,7 @@ describe("POST /api/contact", () => {
     );
 
     assert.equal(response.status, 200);
-    assert.equal(smtp.options[0].auth.pass, "uhpcvzbcqokpqtzs");
+    assert.equal(smtp.options[0].auth.pass, "unittestapppassword");
     assert.equal(smtp.deliveries[0].from, "Mia's Services <portfolio@example.com>");
   });
 
