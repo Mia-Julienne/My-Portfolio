@@ -6,9 +6,11 @@ const React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
 const {
   getSiteOrigin,
+  getProductionSiteOrigin,
   createPageMetadata,
   publicIndexablePages,
 } = require("@/lib/seo");
+const { siteConfig } = require("@/lib/site");
 const {
   createSiteStructuredData,
   createProfilePageStructuredData,
@@ -70,7 +72,24 @@ describe("technical SEO metadata", () => {
       () => getSiteOrigin("https://portfolio.example.test/path"),
       /HTTPS origin/,
     );
-    assert.equal(getSiteOrigin("http://localhost:3000"), "http://localhost:3000");
+    assert.equal(
+      getSiteOrigin("http://localhost:3000"),
+      siteConfig.siteUrl,
+    );
+  });
+
+  it("uses the configured production origin instead of localhost for indexing", () => {
+    assert.equal(
+      getProductionSiteOrigin("http://localhost:3000"),
+      siteConfig.siteUrl,
+    );
+    assert.equal(getSiteOrigin(""), siteConfig.siteUrl);
+    const metadata = createPageMetadata("about", "http://localhost:3000");
+    assert.equal(
+      metadata.alternates.canonical,
+      `${siteConfig.siteUrl}/about`,
+    );
+    assert.equal(metadata.openGraph.url, `${siteConfig.siteUrl}/about`);
   });
 
   it("generates only the five public routes in sitemap and robots output", () => {
@@ -89,7 +108,40 @@ describe("technical SEO metadata", () => {
       assert.deepEqual(robots().rules, {
         userAgent: "*",
         allow: "/",
+        disallow: [
+          "/admin",
+          "/admin-preview",
+          "/api/admin",
+          "/api/contact",
+          "/api/feedback",
+        ],
       });
+      assert.deepEqual(publicIndexablePages.map(({ path }) => path), [
+        "/",
+        "/about",
+        "/projects",
+        "/contact",
+        "/feedback",
+      ]);
+      assert.equal(new Set(entries.map(({ url }) => url)).size, entries.length);
+    } finally {
+      if (previousUrl === undefined) delete process.env.NEXT_PUBLIC_SITE_URL;
+      else process.env.NEXT_PUBLIC_SITE_URL = previousUrl;
+    }
+  });
+
+  it("never publishes localhost sitemap or robots URLs in local configuration", () => {
+    const previousUrl = process.env.NEXT_PUBLIC_SITE_URL;
+    process.env.NEXT_PUBLIC_SITE_URL = "http://localhost:3000";
+
+    try {
+      const entries = sitemap();
+      assert.ok(entries.every(({ url }) => url.startsWith(siteConfig.siteUrl)));
+      assert.ok(entries.every(({ url }) => !url.includes("localhost")));
+      assert.equal(
+        robots().sitemap,
+        `${siteConfig.siteUrl}/sitemap.xml`,
+      );
     } finally {
       if (previousUrl === undefined) delete process.env.NEXT_PUBLIC_SITE_URL;
       else process.env.NEXT_PUBLIC_SITE_URL = previousUrl;

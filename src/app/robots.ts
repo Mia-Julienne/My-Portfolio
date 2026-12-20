@@ -1,16 +1,19 @@
 import type { MetadataRoute } from "next";
-import { getSiteOrigin } from "@/lib/seo";
-
-export const dynamic = "force-dynamic";
+import { getProductionSiteOrigin } from "@/lib/seo";
 
 export default function robots(): MetadataRoute.Robots {
-  const origin = getSiteOrigin();
-
   return {
     rules: {
       userAgent: "*",
       allow: "/",
+      disallow: [
+        "/admin",
+        "/admin-preview",
+        "/api/admin",
+        "/api/contact",
+        "/api/feedback",
+      ],
     },
-    ...(origin ? { sitemap: `${origin}/sitemap.xml` } : {}),
+    sitemap: `${getProductionSiteOrigin()}/sitemap.xml`,
   };
 }

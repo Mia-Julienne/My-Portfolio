@@ -481,7 +481,7 @@ Contact email:
 
 Optional:
 
-- `NEXT_PUBLIC_SITE_URL`
+- `NEXT_PUBLIC_SITE_URL` (defaults to the production origin in `siteConfig.siteUrl`; set only when overriding it with the exact HTTPS production origin)
 
 ## 10. Rollback and recovery
 

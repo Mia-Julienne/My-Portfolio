@@ -1,11 +1,8 @@
 import type { MetadataRoute } from "next";
-import { getSiteOrigin, publicIndexablePages } from "@/lib/seo";
-
-export const dynamic = "force-dynamic";
+import { getProductionSiteOrigin, publicIndexablePages } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const origin = getSiteOrigin();
-  if (!origin) return [];
+  const origin = getProductionSiteOrigin();
 
   return publicIndexablePages.map(({ path, priority }) => ({
     url: new URL(path, origin).toString(),

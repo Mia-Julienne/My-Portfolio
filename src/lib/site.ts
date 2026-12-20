@@ -67,6 +67,7 @@ const contactEmail = "julienneemma21@gmail.com";
 const contactPhone = "+237681792594";
 
 export const siteConfig = {
+  siteUrl: "https://mias-services.vercel.app",
   brand: {
     name: "Mia's Services",
     monogram: "MS",

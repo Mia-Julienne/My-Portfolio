@@ -54,8 +54,10 @@ export const pageMetadataDefaults: Record<
 export function getSiteOrigin(
   configuredUrl: string | null | undefined = process.env.NEXT_PUBLIC_SITE_URL,
 ) {
+  if (configuredUrl === null) return null;
+
   const value = configuredUrl?.trim();
-  if (!value) return null;
+  if (!value) return siteConfig.siteUrl;
 
   let url: URL;
   try {
@@ -81,7 +83,17 @@ export function getSiteOrigin(
     );
   }
 
+  if (isLocalHttp) {
+    return siteConfig.siteUrl;
+  }
+
   return url.origin;
+}
+
+export function getProductionSiteOrigin(
+  configuredUrl: string | null | undefined = process.env.NEXT_PUBLIC_SITE_URL,
+) {
+  return getSiteOrigin(configuredUrl) ?? siteConfig.siteUrl;
 }
 
 export function createPageMetadata(
