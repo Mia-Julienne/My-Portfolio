@@ -12,7 +12,7 @@ if (-not (Test-Path .env.local)) { Copy-Item .env.example .env.local }
 npm run dev
 ```
 
-Add credentials to `.env.local` only after checking that you are not replacing an existing file. `.env.local` is ignored by Git. `.env.example` contains names and blank placeholders only.
+Add credentials to `.env.local` only after checking that you are not replacing an existing file. `.env.local` is ignored by Git. `.env.example` contains safe placeholders only and no credentials.
 
 ## Contact email
 
@@ -33,7 +33,7 @@ SMTP credentials remain server-only. Automated tests use mocked SMTP and never s
 
 ## Search and social metadata
 
-The configured production origin is `https://mias-services.vercel.app` in `siteConfig.siteUrl`. `NEXT_PUBLIC_SITE_URL` may override it with the exact HTTPS production origin (no path); do not use a preview URL. Canonical URLs, Open Graph/Twitter image URLs, JSON-LD URLs, and the sitemap use this origin. Localhost configuration is normalized to the production origin in metadata, the sitemap, and robots output.
+The configured production origin is `https://mias-services237.eu.cc` in `siteConfig.siteUrl`. `NEXT_PUBLIC_SITE_URL` may override it with the exact HTTPS production origin (no path); set it to this origin in the production environment and do not use a preview URL. Canonical URLs, Open Graph/Twitter image URLs, JSON-LD URLs, and the sitemap use this origin. Local development works without setting this variable; localhost configuration is normalized to the production origin in metadata, the sitemap, and robots output.
 
 The five public pages have distinct English titles and descriptions. The generated `/api/seo-image` portfolio sharing image is a branded 1200 × 630 PNG. API endpoints and downloadable CV documents return `X-Robots-Tag: noindex, nofollow`; the sitemap lists only Home, About, Projects, Contact, and Feedback.
 

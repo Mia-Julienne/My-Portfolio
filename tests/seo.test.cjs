@@ -21,6 +21,51 @@ const sitemap = require("@/app/sitemap").default;
 const robots = require("@/app/robots").default;
 
 describe("technical SEO metadata", () => {
+  it("uses the new production origin consistently across SEO outputs", () => {
+    const origin = "https://mias-services237.eu.cc";
+    const previousUrl = process.env.NEXT_PUBLIC_SITE_URL;
+    assert.equal(siteConfig.siteUrl, origin);
+
+    process.env.NEXT_PUBLIC_SITE_URL = origin;
+    try {
+      for (const { key, path } of publicIndexablePages) {
+        const metadata = createPageMetadata(key, origin);
+        const canonical = `${origin}${path}`;
+
+        assert.equal(metadata.alternates.canonical, canonical);
+        assert.equal(metadata.openGraph.url, canonical);
+        assert.equal(
+          metadata.openGraph.images[0].url,
+          `${origin}/api/seo-image`,
+        );
+        assert.equal(
+          metadata.twitter.images[0].url,
+          `${origin}/api/seo-image`,
+        );
+      }
+
+      const entries = sitemap();
+      assert.deepEqual(
+        entries.map(({ url }) => url),
+        publicIndexablePages.map(({ path }) => `${origin}${path}`),
+      );
+      assert.equal(robots().sitemap, `${origin}/sitemap.xml`);
+
+      const siteData = createSiteStructuredData(origin);
+      const profileData = createProfilePageStructuredData(origin);
+      const projectsData = createProjectsStructuredData(origin);
+      assert.equal(siteData["@graph"][0]["@id"], `${origin}/#person`);
+      assert.equal(siteData["@graph"][0].url, `${origin}/`);
+      assert.equal(siteData["@graph"][1]["@id"], `${origin}/#website`);
+      assert.equal(siteData["@graph"][1].url, `${origin}/`);
+      assert.equal(profileData.url, `${origin}/about`);
+      assert.equal(projectsData.url, `${origin}/projects`);
+    } finally {
+      if (previousUrl === undefined) delete process.env.NEXT_PUBLIC_SITE_URL;
+      else process.env.NEXT_PUBLIC_SITE_URL = previousUrl;
+    }
+  });
+
   it("defines unique metadata for every public page", () => {
     const metadata = publicIndexablePages.map(({ key }) =>
       createPageMetadata(key, "https://portfolio.example.test"),

@@ -481,7 +481,7 @@ Contact email:
 
 Optional:
 
-- `NEXT_PUBLIC_SITE_URL` (defaults to the production origin in `siteConfig.siteUrl`; set only when overriding it with the exact HTTPS production origin)
+- `NEXT_PUBLIC_SITE_URL` (defaults to `https://mias-services237.eu.cc`; set this exact HTTPS origin in the production environment)
 
 ## 10. Rollback and recovery
 
