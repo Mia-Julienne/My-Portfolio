@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>MIA monogram</title>
+  <path d="M9 49V16l18 17 18-17v33" stroke="#C6A36A" stroke-width="3.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="m25 49 15-35 15 35M32 34h16" stroke="#E9B8CF" stroke-width="3.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="55" cy="15" r="2" fill="#C6A36A"/>
+</svg>

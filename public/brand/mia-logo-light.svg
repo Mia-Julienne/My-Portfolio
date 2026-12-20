@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 56" fill="none">
+  <title>MIA — software and creative practice</title>
+  <path d="M6 48V8l21 20L48 8v40" stroke="#795D2F" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="m25 48 18-40 18 40M33 31h20" stroke="#9A5570" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="61" cy="8" r="2" fill="#795D2F"/>
+  <text x="78" y="36" fill="#211327" font-family="Georgia, 'Times New Roman', serif" font-size="31" letter-spacing="3">MIA</text>
+  <path d="M80 44h93" stroke="#8E8195" stroke-opacity=".65"/>
+  <text x="80" y="53" fill="#605766" font-family="Arial, Helvetica, sans-serif" font-size="6" letter-spacing="1.45">ENGINEERING · DESIGN</text>
+</svg>

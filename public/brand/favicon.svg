@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Mia's Services</title>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#211A28" stroke="#6F5A70" stroke-width="1.5"/>
+  <path d="M10 49V16l17 17 17-17v33" stroke="#C6A36A" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M35 49v-7c0-6 5-10 11-10 6 0 9-3 9-7 0-6-4-9-10-9-5 0-8 2-10 6" stroke="#E9B8CF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="53" cy="12" r="2" fill="#C6A36A"/>
+</svg>

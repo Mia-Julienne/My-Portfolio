@@ -1,0 +1,52 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+.vercel/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Local Supabase state
+supabase/.temp/
+supabase/.branches/
+supabase/.env
+supabase/.env.*
+
+# Logs, temporary files, and test output
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+tmp/
+temp/
+test-results/
+playwright-report/
+
+# Private keys and local credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets.*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Local-only artifacts; the public CV copy lives under public/documents/
+/240
+/Documents/Emma_Bidmia_CV.pdf
+/supabase/cms-additive-provision.sql
+/supabase/remote-schema-before-reconcile.sql

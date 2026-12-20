@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" rx="28" fill="#211327"/>
+  <circle cx="150" cy="120" r="210" fill="#96506D" opacity=".34"/>
+  <rect x="168" y="102" width="438" height="552" rx="28" fill="#F7F2ED"/>
+  <rect x="202" y="138" width="370" height="106" rx="18" fill="#C6A36A"/>
+  <rect x="202" y="278" width="370" height="18" rx="9" fill="#B9A9C4"/>
+  <rect x="202" y="318" width="296" height="18" rx="9" fill="#DDD1DA"/>
+  <rect x="202" y="386" width="172" height="184" rx="24" fill="#96506D"/>
+  <rect x="400" y="386" width="172" height="184" rx="24" fill="#E9B8CF"/>
+  <circle cx="820" cy="218" r="174" fill="#F7F2ED"/>
+  <circle cx="820" cy="218" r="130" fill="#96506D"/>
+  <circle cx="820" cy="218" r="82" fill="#C6A36A"/>
+  <circle cx="820" cy="218" r="36" fill="#211327"/>
+  <rect x="710" y="458" width="220" height="86" rx="24" fill="#E9B8CF"/>
+  <rect x="746" y="490" width="148" height="18" rx="9" fill="#211327"/>
+  <path d="m954 468 86-86 42 42-86 86-56 14Z" fill="#C6A36A"/>
+</svg>
