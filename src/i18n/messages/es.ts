@@ -316,10 +316,10 @@ const es = {
           },
           btech: {
             date: "2026",
-            title: "BTech en Ingeniería de Software",
+            title: "BAC+3 (BTech) en Ingeniería de Software",
             summary: "Evolución del sistema de exámenes original más allá de las preguntas tipo test.",
             details:
-              "Obtención del BTech en Ingeniería de Software en VISHI Higher Institute en 2026. El proyecto de exámenes anterior evolucionó a KORA, con preguntas estructuradas, corrección asistida por IA y supervisión de exámenes basada en MediaPipe. KORA obtuvo la calificación Excellent.",
+              "Obtención de la titulación BAC+3 (BTech) en Ingeniería de Software en VISHI Higher Institute en 2026. El proyecto de exámenes anterior evolucionó a KORA, con preguntas estructuradas, corrección asistida por IA y supervisión de exámenes basada en MediaPipe. KORA obtuvo la calificación Excellent.",
           },
           loopingBinary: {
             date: "Actualidad",
@@ -334,7 +334,7 @@ const es = {
         eyebrow: "Perfil profesional",
         title: "Ingeniería de software con visión integral del producto.",
         description:
-          "Gwanmesia Emma Julienne Bidmia es ingeniera de software (BTech), desarrolladora full-stack, desarrolladora web y móvil, y diseñadora gráfica. Su experiencia abarca tecnologías MERN, C#, desarrollo web y móvil práctico y sistemas basados en IA.",
+          "Gwanmesia Emma Julienne Bidmia es ingeniera de software con una titulación BAC+3 (BTech), desarrolladora full-stack, desarrolladora web y móvil, y diseñadora gráfica. Su experiencia abarca tecnologías MERN, C#, desarrollo web y móvil práctico y sistemas basados en IA.",
         employmentFund:
           "Registrada en el National Youth Employment Fund.",
       },

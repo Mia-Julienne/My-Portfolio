@@ -81,7 +81,11 @@ describe("interface translations", () => {
       React.createElement(AcademicHighlights),
     );
 
-    assert.match(markup, /BAC\+3/);
+    assert.match(markup, /BAC\+3 \(BTech\)/);
+    assert.match(
+      markup,
+      /class="academic-highlight__qualification" aria-hidden="true"> \(BTech\)<\/span>/,
+    );
     assert.match(markup, /2026/);
     assert.doesNotMatch(markup, /2023–2026/);
   });

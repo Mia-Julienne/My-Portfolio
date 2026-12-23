@@ -4,8 +4,9 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const { describe, it } = require("node:test");
-const { messages } = require("@/i18n");
+const { messages, languages } = require("@/i18n");
 const { buildStaticCmsImportRows } = require("@/lib/cms/static-content-import");
+const { STATIC_CMS_JOURNEY_IDS } = require("@/lib/cms/static-import-ids");
 const { buildSql } = require("../scripts/generate-static-cms-import.cjs");
 
 describe("static portfolio CMS import", () => {
@@ -34,6 +35,28 @@ describe("static portfolio CMS import", () => {
       messages.en.pages.about.profile.description,
     );
     assert.equal(profile.content.career_objectives, "");
+  });
+
+  it("keeps the BAC+3 (BTech) qualification in every CMS language", () => {
+    const data = buildStaticCmsImportRows();
+    const qualification = data.journey.find(
+      (item) => item.id === STATIC_CMS_JOURNEY_IDS.btech,
+    );
+
+    for (const locale of languages) {
+      const journeyTranslation = qualification.translations.find(
+        (translation) => translation.locale === locale,
+      );
+      const profileTranslation = data.about.translations.find(
+        (translation) => translation.locale === locale,
+      );
+
+      assert.match(journeyTranslation.title, /BAC\+3 \(BTech\)/);
+      assert.match(journeyTranslation.description, /BAC\+3 \(BTech\)/);
+      assert.match(profileTranslation.content.biography, /BAC\+3 \(BTech\)/);
+    }
+
+    assert.match(buildSql(), /BAC\+3 \(BTech\)/);
   });
 
   it("uses stable unique keys and leaves existing rows insert-only", () => {

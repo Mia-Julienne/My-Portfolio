@@ -98,6 +98,34 @@ describe("technical SEO metadata", () => {
     }
   });
 
+  it("targets distinct, content-supported search intents for public pages", () => {
+    const metadata = Object.fromEntries(
+      publicIndexablePages.map(({ key }) => [
+        key,
+        createPageMetadata(key, "https://portfolio.example.test"),
+      ]),
+    );
+
+    assert.match(
+      metadata.home.description,
+      /software engineer and full-stack developer/i,
+    );
+    assert.match(
+      metadata.about.description,
+      /education, development experience, full-stack skills/i,
+    );
+    assert.match(metadata.projects.description, /KORA exam software/i);
+    assert.match(metadata.contact.description, /website or mobile app development/i);
+    assert.match(metadata.feedback.description, /reviewed before approved feedback appears publicly/i);
+    assert.ok(
+      Object.values(metadata).every(
+        ({ description }) =>
+          description.length >= 80 && description.length <= 160,
+      ),
+      "each public page should have a concise, useful description",
+    );
+  });
+
   it("does not invent a canonical origin when none is configured", () => {
     const metadata = createPageMetadata("home", null);
 

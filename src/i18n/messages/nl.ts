@@ -316,10 +316,10 @@ const nl = {
           },
           btech: {
             date: "2026",
-            title: "BTech in Software Engineering",
+            title: "BAC+3 (BTech) in Software Engineering",
             summary: "Het oorspronkelijke examensysteem verder ontwikkeld dan meerkeuzevragen.",
             details:
-              "In 2026 de BTech in Software Engineering behaald aan VISHI Higher Institute. Het eerdere examenproject groeide uit tot KORA, met gestructureerde vragen, AI-ondersteunde beoordeling en proctoring op basis van MediaPipe. KORA werd verdedigd met het predicaat Excellent.",
+              "In 2026 de kwalificatie BAC+3 (BTech) in Software Engineering behaald aan VISHI Higher Institute. Het eerdere examenproject groeide uit tot KORA, met gestructureerde vragen, AI-ondersteunde beoordeling en proctoring op basis van MediaPipe. KORA werd verdedigd met het predicaat Excellent.",
           },
           loopingBinary: {
             date: "Huidig",
@@ -334,7 +334,7 @@ const nl = {
         eyebrow: "Professioneel profiel",
         title: "Software-engineering met zicht op het hele product.",
         description:
-          "Gwanmesia Emma Julienne Bidmia is software-engineer (BTech), full-stackdeveloper, web- en mobiledeveloper en grafisch ontwerper. Haar ervaring omvat MERN-technologieën, C#, praktische web- en mobiele ontwikkeling en AI-systemen.",
+          "Gwanmesia Emma Julienne Bidmia is software-engineer met een kwalificatie BAC+3 (BTech), full-stackdeveloper, web- en mobiledeveloper en grafisch ontwerper. Haar ervaring omvat MERN-technologieën, C#, praktische web- en mobiele ontwikkeling en AI-systemen.",
         employmentFund:
           "Geregistreerd bij het National Youth Employment Fund.",
       },

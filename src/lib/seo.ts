@@ -26,28 +26,27 @@ export const pageMetadataDefaults: Record<
 > = {
   home: {
     title: siteConfig.metadata.title,
-    description:
-      "Portfolio of Gwanmesia Emma Julienne Bidmia, a software engineer and full-stack developer building practical web, mobile, and AI-integrated experiences.",
+    description: siteConfig.metadata.description,
   },
   about: {
-    title: "About Emma Bidmia",
+    title: "About Emma Bidmia | Software Engineer",
     description:
-      "Learn about Gwanmesia Emma Julienne Bidmia's software engineering background, experience, skills, education, and creative practice.",
+      "Learn about Emma Bidmia's software engineering education, development experience, full-stack skills, projects, and creative work in Douala, Cameroon.",
   },
   projects: {
-    title: "Software Projects",
+    title: "Software & Web Projects",
     description:
-      "Explore software and web projects by Gwanmesia Emma Julienne Bidmia, including KORA, Dainty Bloom, TechSquad Cameroon, and Dayra.",
+      "Explore Emma Bidmia's software projects, including KORA exam software, Dainty Bloom, TechSquad Cameroon, Dayra, and other web and mobile work.",
   },
   contact: {
-    title: "Contact Emma Bidmia",
+    title: "Contact Emma Bidmia | Web Development",
     description:
-      "Contact Gwanmesia Emma Julienne Bidmia about software engineering, full-stack, web and mobile development, or design work.",
+      "Contact Emma Bidmia in Douala, Cameroon, about full-stack software engineering, website or mobile app development, management systems, or design work.",
   },
   feedback: {
-    title: "Share Portfolio Feedback",
+    title: "Portfolio Feedback",
     description:
-      "Share feedback about working with Gwanmesia Emma Julienne Bidmia. Name and feedback are required; email and rating are optional.",
+      "Share feedback about Emma Bidmia's portfolio or working together. Submissions are reviewed before approved feedback appears publicly.",
   },
 };
 

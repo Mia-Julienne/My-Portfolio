@@ -316,10 +316,10 @@ const de = {
           },
           btech: {
             date: "2026",
-            title: "BTech in Software Engineering",
+            title: "BAC+3 (BTech) in Software Engineering",
             summary: "Das ursprüngliche Prüfungssystem über MCQs hinaus weiterentwickelt.",
             details:
-              "2026 den BTech in Software Engineering am VISHI Higher Institute erworben. Aus dem früheren Prüfungsprojekt wurde KORA mit strukturierten Fragen, KI-gestützter Bewertung und MediaPipe-basierter Prüfungsaufsicht. KORA wurde mit der Note Excellent verteidigt.",
+              "2026 den Abschluss BAC+3 (BTech) in Software Engineering am VISHI Higher Institute erworben. Aus dem früheren Prüfungsprojekt wurde KORA mit strukturierten Fragen, KI-gestützter Bewertung und MediaPipe-basierter Prüfungsaufsicht. KORA wurde mit der Note Excellent verteidigt.",
           },
           loopingBinary: {
             date: "Aktuell",
@@ -334,7 +334,7 @@ const de = {
         eyebrow: "Berufliches Profil",
         title: "Software Engineering mit Blick auf das ganze Produkt.",
         description:
-          "Gwanmesia Emma Julienne Bidmia ist Software Engineerin (BTech), Full-Stack-Entwicklerin, Web- und Mobile-Entwicklerin sowie Grafikdesignerin. Ihre Erfahrung umfasst MERN-Technologien, C#, praktische Web- und Mobile-Entwicklung und KI-gestützte Systeme.",
+          "Gwanmesia Emma Julienne Bidmia ist Software Engineerin mit einem Abschluss BAC+3 (BTech), Full-Stack-Entwicklerin, Web- und Mobile-Entwicklerin sowie Grafikdesignerin. Ihre Erfahrung umfasst MERN-Technologien, C#, praktische Web- und Mobile-Entwicklung und KI-gestützte Systeme.",
         employmentFund:
           "Beim National Youth Employment Fund registriert.",
       },

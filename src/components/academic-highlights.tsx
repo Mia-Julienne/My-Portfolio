@@ -131,7 +131,13 @@ export function AcademicHighlights() {
             >
               {qualification}
             </span>
-            <span className="visually-hidden">BAC+3</span>
+            <span
+              className="academic-highlight__qualification"
+              aria-hidden="true"
+            >
+              {" (BTech)"}
+            </span>
+            <span className="visually-hidden">BAC+3 (BTech)</span>
           </p>
           <p className="academic-highlight__description">
             {t.home.academic.qualificationDescription}

@@ -961,6 +961,13 @@ html[data-theme="light"] .contact-icon-link--whatsapp {
   text-align: center;
 }
 
+.academic-highlight__qualification {
+  font-family: var(--font-body);
+  font-size: 0.42em;
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+
 .academic-highlight__counter--year {
   min-width: 4ch;
   text-align: left;

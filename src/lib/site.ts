@@ -221,9 +221,8 @@ export const siteConfig = {
     { key: "versionControl", skills: ["Git", "GitHub"] },
   ],
   metadata: {
-    title:
-      "Mia's Services | Emma Bidmia | Software Engineer",
+    title: "Emma Bidmia | Software Engineer & Full-Stack Developer",
     description:
-      "Mia's Services is the portfolio of Gwanmesia Emma Julienne Bidmia, Software Engineer, Full-Stack Developer, Web and Mobile Developer, and Graphic Designer.",
+      "Emma Bidmia is a software engineer and full-stack developer in Douala, Cameroon, building web and mobile apps, management systems, and AI-integrated products.",
   },
 } as const;
